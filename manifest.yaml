@@ -1,0 +1,39 @@
+version: 0.0.1
+type: plugin
+author: aigrow
+name: aigrow
+label:
+  en_US: AIGROW
+  zh_Hans: AIGROW
+description:
+  en_US: Prepaid OpenAI-compatible API for Claude, GPT, Gemini, Grok, Qwen and Kimi models behind one API key, each model checked against its maker's own endpoint.
+  zh_Hans: 预充值的 OpenAI 兼容 API，一个 API Key 使用 Claude、GPT、Gemini、Grok、Qwen 与 Kimi 模型，每个模型都对照厂商自己的接口做过核验。
+icon: icon_small.svg
+created_at: "2026-11-21T12:00:00Z"
+tags:
+  - other
+resource:
+  memory: 268435456
+  permission:
+    model:
+      enabled: true
+      llm: true
+plugins:
+  models:
+    - provider/aigrow.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: 1.0.0
+privacy: PRIVACY.md
+contact: hello@aigrow.gg
+network:
+  domains:
+    - aigrow.gg
+repo: https://github.com/guglielmo-io/dify-plugin-aigrow

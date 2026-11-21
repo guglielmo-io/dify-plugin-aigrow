@@ -1,0 +1,108 @@
+provider: aigrow
+label:
+  en_US: AIGROW
+description:
+  en_US: Claude, GPT, Gemini, Grok, Qwen and Kimi models behind one prepaid API key, each checked against its maker's own endpoint.
+  zh_Hans: 一个预充值 API Key 使用 Claude、GPT、Gemini、Grok、Qwen 与 Kimi 模型，每个模型都对照厂商自己的接口做过核验。
+icon_small:
+  en_US: icon_small.svg
+icon_large:
+  en_US: icon_large.svg
+background: "#F5F5F5"
+help:
+  title:
+    en_US: Get your API key from AIGROW
+    zh_Hans: 从 AIGROW 获取 API Key
+  url:
+    en_US: https://aigrow.gg/dashboard/api
+supported_model_types:
+  - llm
+configurate_methods:
+  - predefined-model
+  - customizable-model
+provider_credential_schema:
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your AIGROW API key
+        zh_Hans: 在此输入您的 AIGROW API Key
+model_credential_schema:
+  model:
+    label:
+      en_US: Model Name
+      zh_Hans: 模型名称
+    placeholder:
+      en_US: Enter a model ID from https://aigrow.gg/v1/models, e.g. claude-haiku-5.5
+      zh_Hans: 输入 https://aigrow.gg/v1/models 中的模型 ID，例如 claude-haiku-5.5
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your AIGROW API key
+        zh_Hans: 在此输入您的 AIGROW API Key
+    - variable: context_size
+      label:
+        en_US: Model context size
+        zh_Hans: 模型上下文长度
+      type: text-input
+      required: true
+      default: "200000"
+      placeholder:
+        en_US: Enter the context size
+        zh_Hans: 输入上下文长度
+    - variable: max_tokens
+      label:
+        en_US: Upper bound for max tokens
+        zh_Hans: 最大 token 上限
+      type: text-input
+      required: false
+      default: "32768"
+    - variable: function_calling_type
+      label:
+        en_US: Function calling
+        zh_Hans: 函数调用
+      type: select
+      required: false
+      default: tool_call
+      options:
+        - value: no_call
+          label:
+            en_US: Not Support
+            zh_Hans: 不支持
+        - value: tool_call
+          label:
+            en_US: Support
+            zh_Hans: 支持
+    - variable: vision_support
+      label:
+        en_US: Vision Support
+        zh_Hans: 是否支持 Vision
+      type: select
+      required: false
+      default: support
+      options:
+        - value: support
+          label:
+            en_US: "Yes"
+            zh_Hans: 是
+        - value: no_support
+          label:
+            en_US: "No"
+            zh_Hans: 否
+models:
+  llm:
+    predefined:
+      - models/llm/*.yaml
+    position: models/llm/_position.yaml
+extra:
+  python:
+    provider_source: provider/aigrow.py
+    model_sources:
+      - models/llm/llm.py
