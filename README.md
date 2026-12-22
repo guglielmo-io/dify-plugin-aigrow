@@ -25,7 +25,7 @@ The plugin needs outbound HTTPS access to `aigrow.gg`.
 
 ## Models
 
-Ten models are predefined, all with tool calling and image input:
+Eleven models are predefined, all with tool calling and image input:
 
 | Model ID | Family | Context |
 | --- | --- | --- |
@@ -34,6 +34,7 @@ Ten models are predefined, all with tool calling and image input:
 | `claude-opus-5.5` | Anthropic Claude | 1,000,000 |
 | `gpt-6.2-sol` | OpenAI GPT | 1,050,000 |
 | `gpt-6.2-astra` | OpenAI GPT | 1,050,000 |
+| `gemini-helium` | Google Gemini | 1,048,576 |
 | `gemini-4-neon` | Google Gemini | 1,048,576 |
 | `gemini-3.8-flash` | Google Gemini | 1,048,576 |
 | `grok-4.7` | xAI Grok | 500,000 |
