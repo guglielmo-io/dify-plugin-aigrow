@@ -1,0 +1,21 @@
+model: minimax-m4
+label:
+  en_US: MiniMax M4
+model_type: llm
+features:
+  - agent-thought
+  - tool-call
+  - multi-tool-call
+  - stream-tool-call
+  - vision
+model_properties:
+  mode: chat
+  context_size: 1000000
+# MiniMax fixes temperature and top_p for this model, so neither is offered.
+parameter_rules:
+  - name: max_tokens
+    use_template: max_tokens
+    type: int
+    default: 4096
+    min: 1
+    max: 131072

@@ -1,17 +1,17 @@
 # AIGROW model provider for Dify
 
 Use [AIGROW](https://aigrow.gg/ai-api) models in Dify. AIGROW is a prepaid API with one key for Claude, GPT, Gemini,
-Grok, Qwen and Kimi models, served on an OpenAI-compatible endpoint at `https://aigrow.gg/v1`.
+Grok, Qwen, Kimi and MiniMax models, served on an OpenAI-compatible endpoint at `https://aigrow.gg/v1`.
 
 Source repository: https://github.com/guglielmo-io/dify-plugin-aigrow
 
 ## What it adds
 
-- **One key, several vendors.** Switching from Claude to GPT, Gemini, Grok, Qwen or Kimi is a model ID change on the
-  same key, so a primary and a fallback model can be set up in Dify without a second integration.
-- **Checked models.** Each model on sale is run against its maker's own endpoint with a public script (answers to a
-  fixed battery and reported token counts). A model that fails the check stops serving requests. The results, with
-  dates, are at https://aigrow.gg/ai-api/genuine-models.
+- **One key, several vendors.** Switching from Claude to GPT, Gemini, Grok, Qwen, Kimi or MiniMax is a model ID change
+  on the same key, so a primary and a fallback model can be set up in Dify without a second integration.
+- **Published model checks.** A fixed battery of questions and the reported token counts are compared with a reference:
+  Anthropic's API for Claude, the same model through OpenRouter for the others. The results, with dates and the models
+  they cover, are at https://aigrow.gg/ai-api/genuine-models. Qwen4-Max and MiniMax M4 are not on that page yet.
 - **Metered prepaid credit.** Usage is metered per request, streamed or not, against prepaid credit, and shown in the
   AIGROW usage dashboard.
 
@@ -25,7 +25,7 @@ The plugin needs outbound HTTPS access to `aigrow.gg`.
 
 ## Models
 
-Eleven models are predefined, all with tool calling and image input:
+Thirteen models are predefined, all with tool calling and image input:
 
 | Model ID | Family | Context |
 | --- | --- | --- |
@@ -38,8 +38,10 @@ Eleven models are predefined, all with tool calling and image input:
 | `gemini-4-neon` | Google Gemini | 1,048,576 |
 | `gemini-3.8-flash` | Google Gemini | 1,048,576 |
 | `grok-4.7` | xAI Grok | 500,000 |
+| `qwen4-max` | Qwen | 1,000,000 |
 | `qwen3.8-max` | Qwen | 1,000,000 |
 | `kimi-k3.1-pro` | Kimi | 1,048,576 |
+| `minimax-m4` | MiniMax | 1,000,000 |
 
 Any other model in `https://aigrow.gg/v1/models` (public, no key needed) can be added through **Add Model** with its
 exact ID. Prices per token are listed at the same address and on https://aigrow.gg/ai-api.

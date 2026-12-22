@@ -6,8 +6,8 @@ label:
   en_US: AIGROW
   zh_Hans: AIGROW
 description:
-  en_US: Prepaid OpenAI-compatible API for Claude, GPT, Gemini, Grok, Qwen and Kimi models behind one API key, each model checked against its maker's own endpoint.
-  zh_Hans: 预充值的 OpenAI 兼容 API，一个 API Key 使用 Claude、GPT、Gemini、Grok、Qwen 与 Kimi 模型，每个模型都对照厂商自己的接口做过核验。
+  en_US: Prepaid OpenAI-compatible API for Claude, GPT, Gemini, Grok, Qwen, Kimi and MiniMax models behind one API key, with dated model checks published.
+  zh_Hans: 预充值的 OpenAI 兼容 API，一个 API Key 使用 Claude、GPT、Gemini、Grok、Qwen、Kimi 与 MiniMax 模型，并公开带日期的模型核验结果。
 icon: icon_small.svg
 created_at: "2026-11-21T12:00:00Z"
 tags:
