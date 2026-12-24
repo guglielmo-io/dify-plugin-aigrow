@@ -10,8 +10,8 @@ Source repository: https://github.com/guglielmo-io/dify-plugin-aigrow
 - **One key, several vendors.** Switching from Claude to GPT, Gemini, Grok, Qwen, Kimi or MiniMax is a model ID change
   on the same key, so a primary and a fallback model can be set up in Dify without a second integration.
 - **Published model checks.** A fixed battery of questions and the reported token counts are compared with a reference:
-  Anthropic's API for Claude, the same model through OpenRouter for the others. The results, with dates and the models
-  they cover, are at https://aigrow.gg/ai-api/genuine-models. Qwen4-Max and MiniMax M4 are not on that page yet.
+  Anthropic's API for Claude, the same model through OpenRouter for the others. The results, with dates, are at
+  https://aigrow.gg/ai-api/genuine-models.
 - **Metered prepaid credit.** Usage is metered per request, streamed or not, against prepaid credit, and shown in the
   AIGROW usage dashboard.
 
