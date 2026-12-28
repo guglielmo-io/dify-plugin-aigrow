@@ -1,4 +1,4 @@
-version: 0.0.2
+version: 0.0.3
 type: plugin
 author: aigrow
 name: aigrow
@@ -6,8 +6,8 @@ label:
   en_US: AIGROW
   zh_Hans: AIGROW
 description:
-  en_US: Prepaid OpenAI-compatible API for Claude, GPT, Gemini, Grok, Qwen, Kimi and MiniMax models behind one API key, with dated model checks published.
-  zh_Hans: 预充值的 OpenAI 兼容 API，一个 API Key 使用 Claude、GPT、Gemini、Grok、Qwen、Kimi 与 MiniMax 模型，并公开带日期的模型核验结果。
+  en_US: Prepaid OpenAI-compatible API for Claude, GPT, Gemini, Grok, Qwen, Kimi, MiniMax and GLM models behind one API key, with dated model checks published.
+  zh_Hans: 预充值的 OpenAI 兼容 API，一个 API Key 使用 Claude、GPT、Gemini、Grok、Qwen、Kimi、MiniMax 与 GLM 模型，并公开带日期的模型核验结果。
 icon: icon_small.svg
 created_at: "2026-11-21T12:00:00Z"
 tags:
@@ -22,7 +22,7 @@ plugins:
   models:
     - provider/aigrow.yaml
 meta:
-  version: 0.0.2
+  version: 0.0.3
   arch:
     - amd64
     - arm64
